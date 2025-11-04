@@ -1,0 +1,27 @@
+# Node / Vite
+node_modules/
+dist/
+.env
+/.parcel-cache
+/.vite
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java / Spring Boot / Maven / Gradle
+/target/
+/build/
+*.class
+*.jar
+*.war
+.mvn/
+!mvnw
+*.log
+
+# IDEs and OS
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
